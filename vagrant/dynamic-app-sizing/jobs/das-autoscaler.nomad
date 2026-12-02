@@ -1,4 +1,4 @@
-# Copyright IBM Corp. 2020, 2024
+# Copyright IBM Corp. 2020, 2026
 # SPDX-License-Identifier: MPL-2.0
 
 job "das-autoscaler" {
@@ -15,7 +15,7 @@ job "das-autoscaler" {
       driver = "docker"
 
       config {
-        image   = "hashicorp/nomad-autoscaler-enterprise:0.3.3"
+        image   = "hashicorp/nomad-autoscaler-enterprise:0.5.0-ent"
         command = "nomad-autoscaler"
         ports   = ["http"]
 
